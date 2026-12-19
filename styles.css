@@ -16,9 +16,10 @@ html {
 }
 body {
   background: #111c33;
-
   min-height: 100vh;
   padding: 12rem 5% 4rem;
+  display: flex;
+  flex-direction: column;
 }
 h1,
 h2,
@@ -32,6 +33,13 @@ h1 {
   margin-bottom: 1.5rem;
 }
 h3 {
+  font-size: clamp(1.6rem, 2.5vw, 2.2rem);
+  line-height: 1.6;
+  margin-bottom: 2rem;
+  max-width: 80rem;
+}
+.about-content p {
+  color: #fff;
   font-size: clamp(1.6rem, 2.5vw, 2.2rem);
   line-height: 1.6;
   margin-bottom: 2rem;
@@ -83,6 +91,32 @@ h3 {
 .navbar ul a:hover {
   color: #030303;
 }
+.footer {
+  width: 100%;
+  margin-top: auto;
+  padding: 2rem 0 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.15);
+  color: #d1d5db;
+  font-size: 1.4rem;
+  text-align: center;
+}
+.footer a {
+  color: #10b981;
+  transition: 0.3s ease;
+}
+.footer a:hover {
+  color: #fff;
+}
+.profile-image {
+  width: 18rem;
+  height: 18rem;
+  float: right;
+  margin: 0 0 2rem 3rem;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: center;
+  border: 0.4rem solid #10b981;
+}
 #menu-icon {
   font-size: 3rem;
   color: #fff;
@@ -90,7 +124,30 @@ h3 {
   margin-left: 20px;
   display: none;
 }
-
+.btn {
+  display: inline-flex;
+  margin: 0;
+  padding: 0.8rem 1.6rem;
+  color: #fff;
+  background: #10b981;
+  border: 2px solid #10b981;
+  border-radius: 2.4rem;
+  font: 600 1.3rem "Poppins", sans-serif;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background 0.3s ease, color 0.3s ease, transform 0.3s ease;
+}
+.home-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+.btn:hover {
+  color: #10b981;
+  background: transparent;
+  transform: translateY(-2px);
+}
 @media (max-width: 700px) {
   body {
     padding-top: 14rem;
