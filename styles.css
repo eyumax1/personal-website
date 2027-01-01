@@ -117,45 +117,158 @@ h3 {
   font-size: 1.6rem;
   line-height: 1.7;
 }
+/*=============goals style=====*/
+.goals-content {
+  width: min(100%, 82rem);
+  margin: 0 auto;
+}
+.goals-content h1 span {
+  color: #10b981;
+}
+.goals-text {
+  padding-left: clamp(2rem, 4vw, 4rem);
+  border-left: 0.4rem solid #10b981;
+}
+.goals-text p {
+  color: #e5e7eb;
+  font-size: clamp(1.6rem, 1.8vw, 1.9rem);
+  line-height: 1.9;
+  margin-bottom: 2.2rem;
+}
+.goals-text .goals-lead {
+  color: #fff;
+  font-size: clamp(2rem, 3vw, 2.8rem);
+  font-weight: 600;
+  line-height: 1.5;
+}
+.goals-text .goals-conclusion {
+  margin-bottom: 0;
+  color: #10b981;
+  font-weight: 600;
+}
+/*=============contact style=====*/
+.contact-content {
+  width: min(100%, 82rem);
+  margin: 0 auto;
+}
+.contact-content h1 span {
+  color: #10b981;
+}
+.contact-form {
+  display: grid;
+  gap: 2rem;
+  padding-left: clamp(2rem, 4vw, 4rem);
+  border-left: 0.4rem solid #10b981;
+}
+.form-field {
+  display: grid;
+  gap: 0.8rem;
+}
+.form-field label {
+  color: #fff;
+  font-size: 1.6rem;
+  font-weight: 600;
+}
+.form-field input,
+.form-field textarea {
+  width: 100%;
+  padding: 1.4rem 1.6rem;
+  color: #fff;
+  background: #182640;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  border-radius: 0.8rem;
+  font-size: 1.6rem;
+  resize: vertical;
+}
+.form-field input::placeholder,
+.form-field textarea::placeholder {
+  color: #9ca3af;
+}
+.form-field input:focus,
+.form-field textarea:focus {
+  border-color: #10b981;
+  box-shadow: 0 0 0 0.2rem rgba(16, 185, 129, 0.15);
+}
+.form-field input.invalid,
+.form-field textarea.invalid {
+  border-color: #fb7185;
+  box-shadow: 0 0 0 0.2rem rgba(251, 113, 133, 0.12);
+}
+.form-error {
+  min-height: 1.8rem;
+  color: #fb7185;
+  font-size: 1.3rem;
+}
+.form-status {
+  min-height: 1.8rem;
+  color: #10b981;
+  font-size: 1.5rem;
+  font-weight: 600;
+}
+.contact-submit {
+  justify-self: start;
+  padding: 1rem 2.4rem;
+  font-size: 1.5rem;
+}
+/*=============social links=====*/
+.social-links {
+  display: flex;
+  gap: 1.2rem;
+  margin-top: 3.5rem;
+  margin-left: clamp(2rem, 4vw, 4rem);
+}
+.social-links a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 4.6rem;
+  height: 4.6rem;
+  color: #fff;
+  background: #182640;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 50%;
+  font-size: 2.2rem;
+  transition: 0.3s ease;
+}
+.social-links a:hover {
+  color: #111c33;
+  background: #10b981;
+  border-color: #10b981;
+  transform: translateY(-3px);
+}
 /*=============hobbies style=====*/
 .hobbies-content {
-  width: min(100%, 90rem);
+  width: min(100%, 82rem);
   margin: 0 auto;
 }
 .hobbies-content h1 span {
   color: #10b981;
 }
-.hobbies-grid {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 2rem;
-  margin-top: 2rem;
+.hobbies-text {
+  padding-left: clamp(2rem, 4vw, 4rem);
+  border-left: 0.4rem solid #10b981;
 }
-.hobbies-card {
-  padding: clamp(2rem, 4vw, 3.5rem);
-  background: #182640;
-  border: 1px solid rgba(255, 255, 255, 0.12);
-  border-left: 0.5rem solid #10b981;
-  border-radius: 1.2rem;
-  box-shadow: 0 1.2rem 3rem rgba(0, 0, 0, 0.2);
-}
-.hobbies-card h2 {
+.hobbies-text h2 {
   margin-bottom: 1.2rem;
   color: #10b981;
   font-size: clamp(2rem, 3vw, 2.6rem);
 }
-.hobbies-card p {
+.hobbies-text p {
   color: #e5e7eb;
-  font-size: clamp(1.5rem, 1.8vw, 1.8rem);
-  line-height: 1.8;
+  font-size: clamp(1.6rem, 1.8vw, 1.9rem);
+  line-height: 1.9;
+  margin-bottom: 2.2rem;
 }
-.hobbies-intro,
-.hobbies-conclusion {
-  border-left-width: 0.7rem;
+.hobbies-text .hobbies-lead {
+  color: #fff;
+  font-size: clamp(2rem, 3vw, 2.8rem);
+  font-weight: 600;
+  line-height: 1.5;
 }
-.hobbies-conclusion {
-  margin-top: 2rem;
-  text-align: center;
+.hobbies-text .hobbies-conclusion {
+  margin-bottom: 0;
+  color: #10b981;
+  font-weight: 600;
 }
 /*=================================================================*/
  /*==================header ===============*/
@@ -263,10 +376,6 @@ h3 {
 @media (max-width: 700px) {
   body {
     padding-top: 14rem;
-  }
-
-  .hobbies-grid {
-    grid-template-columns: 1fr;
   }
 
   .header {
