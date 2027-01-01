@@ -117,6 +117,46 @@ h3 {
   font-size: 1.6rem;
   line-height: 1.7;
 }
+/*=============hobbies style=====*/
+.hobbies-content {
+  width: min(100%, 90rem);
+  margin: 0 auto;
+}
+.hobbies-content h1 span {
+  color: #10b981;
+}
+.hobbies-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 2rem;
+  margin-top: 2rem;
+}
+.hobbies-card {
+  padding: clamp(2rem, 4vw, 3.5rem);
+  background: #182640;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-left: 0.5rem solid #10b981;
+  border-radius: 1.2rem;
+  box-shadow: 0 1.2rem 3rem rgba(0, 0, 0, 0.2);
+}
+.hobbies-card h2 {
+  margin-bottom: 1.2rem;
+  color: #10b981;
+  font-size: clamp(2rem, 3vw, 2.6rem);
+}
+.hobbies-card p {
+  color: #e5e7eb;
+  font-size: clamp(1.5rem, 1.8vw, 1.8rem);
+  line-height: 1.8;
+}
+.hobbies-intro,
+.hobbies-conclusion {
+  border-left-width: 0.7rem;
+}
+.hobbies-conclusion {
+  margin-top: 2rem;
+  text-align: center;
+}
 /*=================================================================*/
  /*==================header ===============*/
 .header {
@@ -170,7 +210,7 @@ h3 {
 /*=================footer===========*/
 .footer {
   width: 100%;
-  margin-top: auto;
+  margin-top: 4rem;
   padding: 2rem 0 0;
   border-top: 1px solid rgba(255, 255, 255, 0.15);
   color: #d1d5db;
@@ -223,6 +263,10 @@ h3 {
 @media (max-width: 700px) {
   body {
     padding-top: 14rem;
+  }
+
+  .hobbies-grid {
+    grid-template-columns: 1fr;
   }
 
   .header {
