@@ -5,8 +5,6 @@ var messageField = document.getElementById("message");
 var statusText = document.getElementById("form-status");
 
 form.addEventListener("submit", function (event) {
-  event.preventDefault();
-
   var name = nameField.value;
   var email = emailField.value;
   var message = messageField.value;
@@ -43,8 +41,7 @@ form.addEventListener("submit", function (event) {
     valid = false;
   }
 
-  if (valid) {
-    statusText.textContent = "Your message is ready to send.";
-    form.reset();
+  if (!valid) {
+    event.preventDefault();
   }
 });

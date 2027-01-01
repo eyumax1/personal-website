@@ -28,7 +28,7 @@
     </header>
     <main class="contact-content">
         <h1>Contact <span>Me</span></h1>
-        <form class="contact-form" id="contact-form" action="#" method="post" novalidate>
+        <form class="contact-form" id="contact-form" action="processing.php" method="post">
             <div class="form-field">
                 <label for="name">Name</label>
                 <input type="text" id="name" name="name" placeholder="Enter your name" required minlength="2" aria-describedby="name-error">
@@ -47,7 +47,7 @@
                 <span class="form-error" id="message-error" aria-live="polite"></span>
             </div>
 
-            <button type="submit" class="btn contact-submit">Submit</button>
+            <button type="submit" class="btn contact-submit" name="reg" value="1">Submit</button>
             <p class="form-status" id="form-status" aria-live="polite"></p>
         </form>
         <div class="social-links" aria-label="Social media links">
