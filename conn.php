@@ -5,15 +5,5 @@ $pw = "";
 $connection = mysqli_connect($host, $un, $pw);
 
 if (!$connection) {
-    die("Cannot connect to MySQL. Start MySQL in the XAMPP Control Panel.");
+   die("Cannot connect to MySQL. Check that MySQL is running in XAMPP.");
 }
-    else if($connection)
- {
- 	echo "Sucessfully connected";
- }
- else
- 	{ 
-	echo "Error in connection".mysqli_error($connection);
- 		}
-
-?>

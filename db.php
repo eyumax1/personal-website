@@ -2,12 +2,12 @@
 mysqli_report(MYSQLI_REPORT_OFF);
 include __DIR__ . "/conn.php";
 
-$qry = "CREATE DATABASE personal_website";
+$qry = "CREATE DATABASE IF NOT EXISTS personal_website";
 $res = mysqli_query($connection, $qry);
 
 if ($res) {
     if (mysqli_select_db($connection, "personal_website")) {
-        $table = "CREATE TABLE contact_messages (
+        $table = "CREATE TABLE IF NOT EXISTS contact_messages (
             id INT AUTO_INCREMENT PRIMARY KEY,
             name VARCHAR(100) NOT NULL,
             email VARCHAR(254) NOT NULL,
