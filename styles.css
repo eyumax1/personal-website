@@ -23,8 +23,7 @@ body {
 }
 h1,
 h2,
-h3,
-h4 {
+h3 {
   color: white;
 }
 h1 {
@@ -211,11 +210,18 @@ h3 {
   font-size: 1.5rem;
 }
 /*=============social links=====*/
+.social-section {
+  margin-top: 3.5rem;
+  margin-left: clamp(2rem, 4vw, 4rem);
+}
+.social-section h2 {
+  margin-bottom: 1rem;
+  color: #10b981;
+  font-size: 2.2rem;
+}
 .social-links {
   display: flex;
   gap: 1.2rem;
-  margin-top: 3.5rem;
-  margin-left: clamp(2rem, 4vw, 4rem);
 }
 .social-links a {
   display: inline-flex;
@@ -248,11 +254,6 @@ h3 {
   padding-left: clamp(2rem, 4vw, 4rem);
   border-left: 0.4rem solid #10b981;
 }
-.hobbies-text h2 {
-  margin-bottom: 1.2rem;
-  color: #10b981;
-  font-size: clamp(2rem, 3vw, 2.6rem);
-}
 .hobbies-text p {
   color: #e5e7eb;
   font-size: clamp(1.6rem, 1.8vw, 1.9rem);
@@ -284,7 +285,7 @@ h3 {
   padding: 2rem 5%;
   background: #111c33;
   backdrop-filter: blur(10px);
-  transform: all 0.5s ease;
+  transition: all 0.5s ease;
 }
 .logo {
   font-size: clamp(2rem, 2.5vw, 2.5rem); /*clamp(minimum, preferred, maximum);*/
@@ -329,13 +330,6 @@ h3 {
   color: #d1d5db;
   font-size: 1.4rem;
   text-align: center;
-}
-.footer a {
-  color: #10b981;
-  transition: 0.3s ease;
-}
-.footer a:hover {
-  color: #fff;
 }
 /*=================================*/
 .profile-image {
